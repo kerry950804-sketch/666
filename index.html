@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>茶嶼 Tea Island｜3D 互動茶飲形象網站</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- 全螢幕 3D 背景畫布（第 1 幕：微縮茶島與 3 杯招牌） -->
+    <canvas id="world-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="茶嶼 Tea Island 首頁">
+          <span class="brand-zh">茶嶼</span>
+          <span class="brand-en">Tea Island</span>
+        </a>
+        <nav class="nav-links" aria-label="主選單">
+          <a href="#story">品牌故事</a>
+          <a href="#drinks">經典招牌</a>
+          <a href="#game">疊疊禮盒</a>
+          <a href="#store">門市資訊</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="scroll-content">
+      <!-- Act 1: Hero -->
+      <section class="act-section hero-act" id="hero">
+        <div class="container">
+          <div class="glass-card hero-card">
+            <p class="eyebrow">3D TEA ISLAND STORY</p>
+            <h1 class="hero-title">一口山嵐，<br />一盞台灣純茶</h1>
+            <p class="hero-desc">
+              往下滑動，跟著 3D 鏡頭繞行「茶嶼」微縮茶島，認識我們的三款經典招牌與互動小遊戲。
+            </p>
+            <div class="hero-actions">
+              <a href="#drinks" class="btn-primary">探索 3 杯招牌</a>
+              <a href="#game" class="btn-ghost">玩 3D 疊疊禮盒</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Act 1: Brand Story -->
+      <section class="act-section" id="story">
+        <div class="container story-align">
+          <div class="glass-card story-card">
+            <p class="eyebrow">OUR STORY</p>
+            <h2 class="section-title">來自島嶼高處的溫柔茶香</h2>
+            <p class="body-text">
+              「茶嶼」嚴選台灣單一茶園手採原葉，每日晨間控溫手沖冷萃。不靠繁複糖漿，只留住茶湯最乾淨的回甘尾韻。
+            </p>
+            <div class="story-pillars">
+              <div class="pillar">
+                <span class="pillar-num">01</span>
+                <h3>在地原葉</h3>
+                <p>拒絕茶精與碎茶，還原山頭茶香。</p>
+              </div>
+              <div class="pillar">
+                <span class="pillar-num">02</span>
+                <h3>控溫手沖</h3>
+                <p>依焙火程度精準掌握水溫與時間。</p>
+              </div>
+              <div class="pillar">
+                <span class="pillar-num">03</span>
+                <h3>清爽無負擔</h3>
+                <p>推薦無糖微糖，喝出自然甘甜。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Act 1: Featured Drinks -->
+      <section class="act-section" id="drinks">
+        <div class="container">
+          <div class="glass-card drinks-header">
+            <p class="eyebrow">SIGNATURE DRINKS</p>
+            <h2 class="section-title">三款經典招牌</h2>
+            <p class="body-text">微縮茶島上正展示這三款代表作，每一杯都能喝到茶嶼的堅持。</p>
+          </div>
+
+          <div class="drinks-grid">
+            <article class="glass-card drink-card">
+              <div class="drink-meta">
+                <span class="drink-tag">原葉純茶</span>
+                <span class="drink-price">NT$ 45</span>
+              </div>
+              <h3 class="drink-name">高山青茶</h3>
+              <p class="drink-en">High Mountain Oolong</p>
+              <p class="drink-desc">
+                清透蜜綠色茶湯，帶有淡雅蘭花香與山嵐清甜，尾韻乾淨回甘。
+              </p>
+              <p class="drink-tip">推薦：無糖 · 微冰</p>
+            </article>
+
+            <article class="glass-card drink-card">
+              <div class="drink-meta">
+                <span class="drink-tag">小農鮮乳</span>
+                <span class="drink-price">NT$ 65</span>
+              </div>
+              <h3 class="drink-name">炭焙烏龍鮮奶</h3>
+              <p class="drink-en">Roasted Oolong Milk Tea</p>
+              <p class="drink-desc">
+                龍眼木慢火焙製的厚實烏龍茶底，揉合台灣小農鮮乳的柔滑奶香。
+              </p>
+              <p class="drink-tip">推薦：微糖 · 少冰</p>
+            </article>
+
+            <article class="glass-card drink-card">
+              <div class="drink-meta">
+                <span class="drink-tag">鮮果花茶</span>
+                <span class="drink-price">NT$ 55</span>
+              </div>
+              <h3 class="drink-name">白桃茉莉茶</h3>
+              <p class="drink-en">White Peach Jasmine</p>
+              <p class="drink-desc">
+                新鮮茉莉花瓣燻製綠茶，交織清甜白桃果香，如微風般輕盈。
+              </p>
+              <p class="drink-tip">推薦：微糖 · 微冰</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Act 2: 3D Stack the Gift Box Mini-Game -->
+      <section class="act-section game-act" id="game">
+        <div class="container">
+          <div class="glass-card game-panel">
+            <div class="section-header-center">
+              <p class="eyebrow">ACT 02 · MINI GAME</p>
+              <h2 class="section-title">3D 疊疊禮盒拿優惠</h2>
+              <p class="body-text">
+                點擊畫面或按空白鍵，疊滿 <strong>8 層</strong> Blender 製作的 3D 茶嶼禮盒，立即獲得「第二杯半價」折扣碼。
+              </p>
+            </div>
+
+            <div class="game-hud">
+              <div class="hud-item">
+                <span class="hud-label">目前層數</span>
+                <span class="hud-value" id="game-score">0</span>
+              </div>
+              <div class="hud-item">
+                <span class="hud-label">達標目標</span>
+                <span class="hud-value">8 層</span>
+              </div>
+              <div class="hud-item">
+                <span class="hud-label">最佳紀錄</span>
+                <span class="hud-value" id="game-best">0</span>
+              </div>
+            </div>
+
+            <div class="game-stage" id="game-stage">
+              <canvas id="gift-canvas" width="380" height="440" aria-label="3D 疊疊禮盒遊戲畫面"></canvas>
+              <div class="game-overlay" id="game-overlay">
+                <p class="overlay-title" id="overlay-title">準備好了嗎？</p>
+                <p class="overlay-desc" id="overlay-desc">點擊下方按鈕開始挑戰 8 層 3D 茶嶼禮盒</p>
+                <button type="button" class="btn-primary" id="game-start-btn">開始遊戲</button>
+              </div>
+            </div>
+
+            <div class="game-actions">
+              <button type="button" class="btn-secondary" id="game-drop-btn" disabled>點我放下禮盒</button>
+              <p class="game-hint">電腦可按 <strong>空白鍵</strong>｜手機直接 <strong>點一下畫面</strong></p>
+            </div>
+
+            <div class="reward-card" id="reward-card" hidden>
+              <p class="reward-badge">🎉 恭喜達標 8 層！</p>
+              <h3>你已解鎖「第二杯半價」優惠</h3>
+              <div class="coupon-box">
+                <span class="coupon-code" id="coupon-code">TEA2ND</span>
+                <button type="button" class="btn-copy" id="copy-coupon-btn">複製折扣碼</button>
+              </div>
+              <p class="coupon-note" id="copy-status">結帳時出示或輸入即可使用（虛構活動示範）</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Store Info Footer -->
+    <footer class="site-footer" id="store">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <p class="brand-zh footer-logo">茶嶼</p>
+          <p class="brand-en footer-logo-en">Tea Island</p>
+          <p class="footer-slogan">一杯好茶，安放你的日常片刻。</p>
+        </div>
+        <div class="footer-info">
+          <h4>門市資訊</h4>
+          <p>地址：台北市大安區青田街 12 巷 8 號（示範地址）</p>
+          <p>時間：週一至週日 11:00 – 21:00</p>
+          <p>電話：02-2345-6789</p>
+        </div>
+        <div class="footer-social">
+          <h4>追蹤我們</h4>
+          <p>Instagram：@teaisland.tw</p>
+          <p>LINE 官方帳號：@teaisland</p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 茶嶼 Tea Island. 本網站為 Three.js 互動品牌形象示範。</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
